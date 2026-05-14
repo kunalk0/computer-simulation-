@@ -1,0 +1,324 @@
+manufacturing: 'SSD: Similar to RAM/CPU fabrication. HDD: Precision mechanical assembly in a clean room.',
+    interaction: 'Connected to the Motherboard via M.2 (PCIe) or SATA. The CPU requests data, which is then copied to RAM.',
+            },
+specs: {
+    type: 'NVMe SSD, SATA SSD, HDD',
+        capacity: '500GB - 20TB',
+            speed: '500 MB/s - 12,000 MB/s',
+            },
+visuals: {
+    color: '#ffaa00'
+}
+        },
+{
+    id: 'psu',
+        name: 'Power Supply Unit (PSU)',
+            shortName: 'PSU',
+                category: 'Power',
+                    icon: 'Zap',
+                        image: '/images/components/psu.png',
+                            summary: 'Converts wall power (AC) to computer power (DC).',
+                                description: 'The heart of the system\'s power. It takes high voltage AC from your wall and converts it into stable 12V, 5V, and 3.3V DC rails for the components.',
+                                    details: {
+        function: 'Provides clean, stable power. Protects components from surges and spikes.',
+        internals: 'Transformers, capacitors, rectifiers, and switching transistors. Large heatsinks and a fan for cooling.',
+            manufacturing: 'Assembly of electronic components onto a PCB, enclosed in a metal box with modular or fixed cables.',
+                interaction: 'Connects to the Motherboard (24-pin, CPU 8-pin), GPU (PCIe cables), and SATA devices.',
+            },
+    specs: {
+        wattage: '500W - 1600W',
+            efficiency: '80+ Bronze, Gold, Platinum, Titanium',
+                modularity: 'Full, Semi, Non',
+            },
+    visuals: {
+        color: '#ffff00'
+    }
+},
+{
+    id: 'cooler',
+        name: 'CPU Cooler',
+            shortName: 'Cooler',
+                category: 'Cooling',
+                    icon: 'Wind',
+                        image: '/images/components/cooler.png',
+                            summary: 'Keeps the CPU cool to prevent overheating.',
+                                description: 'The CPU generates a lot of heat while working. The cooler dissipates this heat to ensure the processor operates within safe temperature limits.',
+                                    details: {
+        function: 'Transfers heat from the CPU IHS (Integrated Heat Spreader) to fins, where fans blow it away.',
+        internals: 'Air Cooler: Metal heatsink (aluminum/copper) + Fan. AIO (Liquid): Pump, Radiator, Tubing, Liquid coolant.',
+            manufacturing: 'Heatsinks are machined or extruded from metal. Heat pipes are filled with a small amount of liquid.',
+                interaction: 'Sits directly on top of the CPU (with thermal paste). Connects to the motherboard CPU_FAN header.',
+            },
+    specs: {
+        type: 'Air, AIO Liquid',
+            tdp: '150W - 300W',
+                fanSize: '120mm, 140mm',
+            },
+    visuals: {
+        color: '#00ffff'
+    }
+},
+{
+    id: 'case',
+        name: 'PC Case (Chassis)',
+            shortName: 'Case',
+                category: 'Chassis',
+                    icon: 'Box',
+                        summary: 'The enclosure that holds all components together.',
+                            description: 'Protects the internal components and provides airflow management. It defines the size and aesthetic of the build.',
+                                details: {
+        function: 'Houses components, protects from dust/damage, and directs airflow.',
+        internals: 'Metal frame (Steel/Aluminum), Tempered Glass panels, Drive bays, Cable management channels.',
+            manufacturing: 'Stamped and folded metal sheets, painted or powder-coated.',
+                interaction: 'Everything is mounted inside it. Front panel buttons connect to the motherboard.',
+            },
+    specs: {
+        formFactor: 'ATX, mATX, ITX',
+            material: 'Steel, Aluminum, Glass',
+                airflow: 'High Airflow, Silent',
+            },
+    visuals: {
+        color: '#888888'
+    }
+},
+{
+    id: 'fan',
+        name: 'Case Fan',
+            shortName: 'Fan',
+                category: 'Cooling',
+                    icon: 'Fan',
+                        summary: 'Moves air in and out of the case.',
+                            description: 'Essential for airflow. Intake fans bring cool air in, and exhaust fans push hot air out.',
+                                details: {
+        function: 'Creates positive or negative air pressure to cycle air through the case.',
+        internals: 'Motor, Hub, Blades, Frame. Often includes RGB LEDs.',
+            manufacturing: 'Injection molded plastic blades and frame. Brushless DC motor.',
+                interaction: 'Mounted to the Case. Connected to Motherboard SYS_FAN headers.',
+            },
+    specs: {
+        size: '120mm, 140mm',
+            speed: '600 - 2000 RPM',
+                airflow: 'CFM',
+            },
+    visuals: {
+        color: '#ffffff'
+    }
+}
+    ],
+mr: [
+    {
+        id: 'cpu',
+        name: 'केंद्रीय प्रक्रिया युनिट (सीपीयू)',
+        shortName: 'सीपीयू',
+        category: 'प्रक्रिया',
+        icon: 'Cpu',
+        summary: 'संगणकाचा मेंदू. हे सूचना कार्यान्वित करते आणि डेटा प्रवाह नियंत्रित करते.',
+        description: 'सीपीयू हा संगणकाचा प्राथमिक घटक आहे जो त्याचा "मेंदू" म्हणून काम करतो. हे प्रोग्राममधील सूचनांनुसार मूलभूत अंकगणित, तर्क, नियंत्रण आणि इनपुट/आउटपुट (I/O) ऑपरेशन्स करते.',
+        details: {
+            function: 'प्रोग्राम नावाच्या संग्रहित सूचनांचा क्रम कार्यान्वित करते. हे मेमरीमधून सूचना आणते, त्यांचे डीकोड करते आणि त्यांची अंमलबजावणी करते (फेच-डीकोड-एक्झिक्यूट सायकल).',
+            internals: 'सिलिकॉन वेफरवर कोरलेल्या अब्जावधी सूक्ष्म ट्रान्झिस्टरपासून बनलेले. मुख्य भाग म्हणजे ALU (अरिथमेटिक लॉजिक युनिट), कंट्रोल युनिट, रजिस्टर आणि कॅशे (L1, L2, L3).',
+            manufacturing: 'वाळू (सिलिकॉन डायऑक्साइड) पासून तयार केले जाते, ज्याला शुद्ध करून सिलिकॉन इंगॉटमध्ये बनवले जाते, वेफर्समध्ये कापले जाते आणि ट्रान्झिस्टर पॅटर्नसह फोटोलिथोग्राफिक पद्धतीने कोरले जाते. नंतर हीट स्प्रेडर आणि पिन/कॉन्टॅक्टसह पॅकेज केले जाते.',
+            interaction: 'डेटा/सूचना आणण्यासाठी रॅमशी संवाद साधते. ग्राफिक्स कार्यांसाठी GPU शी संवाद साधते. स्टोरेज आणि परिधीय साधनांशी बोलण्यासाठी चिपसेट (मदरबोर्डवर) वापरते.',
+        },
+        specs: {
+            clockSpeed: '३.५ GHz - ५.०+ GHz',
+            cores: '४ - ६४+',
+            socket: 'LGA1700, AM5',
+        },
+        visuals: {
+            color: '#00f0ff'
+        }
+    },
+    {
+        id: 'gpu',
+        name: 'ग्राफिक्स प्रोसेसिंग युनिट (जीपीयू)',
+        shortName: 'जीपीयू',
+        category: 'ग्राफिक्स',
+        icon: 'Monitor',
+        summary: 'प्रतिमा, व्हिडिओ आणि 3D ग्राफिक्स रेंडरिंगसाठी विशेष प्रोसेसर.',
+        description: 'सीपीयू सर्व कामांचा उस्ताद असताना, GPU समांतर प्रक्रियेचा तज्ञ आहे. डिस्प्ले डिव्हाइसवर आउटपुटसाठी फ्रेम बफरमध्ये प्रतिमा तयार करण्याचा वेग वाढवण्यासाठी मेमरी वेगाने हाताळण्यासाठी आणि बदलण्यासाठी डिझाइन केलेले आहे.',
+        details: {
+            function: '3D ग्राफिक्स, व्हिज्युअल इफेक्ट्स आणि व्हिडिओ एन्कोडिंग/डीकोडिंगसाठी आवश्यक जटिल गणितीय गणना हाताळते. मशीन लर्निंगसाठी देखील वापरले जाते.',
+            internals: 'समांतर कार्यांसाठी डिझाइन केलेल्या हजारो लहान कोर असतात. स्वतःची उच्च-गती मेमरी (VRAM) आणि रे ट्रेसिंग आणि टेन्सर ऑपरेशनसाठी विशेष युनिट्स आहेत.',
+            manufacturing: 'सीपीयूसारखेच परंतु उच्च कोर संख्येमुळे खूप मोठा डाय आकार. VRAM चिप्स, पॉवर डिलिव्हरी घटक (VRMs) आणि मोठ्या कूलिंग सोल्यूशनसह PCB वर माउंट केलेले.',
+            interaction: 'सीपीयू कडून ड्रॉ कॉल्स आणि डेटा प्राप्त करते. हा डेटा प्रक्रिया करते आणि अंतिम प्रतिमा मॉनिटरला पाठवते.',
+        },
+        specs: {
+            vram: '८GB - २४GB GDDR6X',
+            clockSpeed: '१.८ GHz - २.५ GHz',
+            power: '२००W - ४५०W',
+        },
+        visuals: {
+            color: '#7000ff'
+        }
+    },
+    {
+        id: 'ram',
+        name: 'रँडम ऍक्सेस मेमरी (रॅम)',
+        shortName: 'रॅम',
+        category: 'मेमरी',
+        icon: 'Grid',
+        summary: 'अल्पकालीन मेमरी. सीपीयूला जलद प्रवेश हवा असलेला डेटा संग्रहित करते.',
+        description: 'रॅम ही अस्थिर मेमरी आहे, म्हणजेच वीज गेल्यावर त्याचा डेटा नष्ट होतो. ती SSD किंवा HDD पेक्षा खूप वेगवान आहे आणि सीपीयूसाठी कार्यक्षेत्र म्हणून काम करते.',
+        details: {
+            function: 'ऑपरेटिंग सिस्टम, चालू प्रोग्राम आणि वर्तमानात वापरात असलेला डेटा तात्पुरता ठेवते. सीपीयूला कोणत्याही क्रमात (रँडम ऍक्सेस) अतिशय कमी विलंबासह डेटामध्ये प्रवेश करण्याची परवानगी देते.',
+            internals: 'ग्रिडमध्ये आयोजित केलेल्या मेमरी सेल (कॅपेसिटर आणि ट्रान्झिस्टर) चा समावेश आहे. आधुनिक रॅम (DDR) घड्याळ सिग्नलच्या वाढत्या आणि घसरत्या दोन्ही कडांवर डेटा ट्रान्सफर करते.',
+            manufacturing: 'सिलिकॉन वेफर्स मेमरी चिप्समध्ये तयार केले जातात, जे नंतर कंट्रोलर चिपसह लहान PCB स्टिक (DIMM) वर सोल्डर केले जातात.',
+            interaction: 'सीपीयूशी थेट जोडलेले (मेमरी कंट्रोलरद्वारे). सीपीयू प्रक्रिया करण्यासाठी स्टोरेज (SSD/HDD) मधून रॅममध्ये डेटा लोड केला जातो.',
+        },
+        specs: {
+            capacity: '१६GB - १२८GB',
+            speed: '३२०० MHz - ६०००+ MHz',
+            type: 'DDR4, DDR5',
+        },
+        visuals: {
+            color: '#00ff9d'
+        }
+    },
+    {
+        id: 'motherboard',
+        name: 'मदरबोर्ड',
+        shortName: 'मदरबोर्ड',
+        category: 'मुख्य बोर्ड',
+        icon: 'Map',
+        summary: 'सर्व घटक एकत्र जोडणारा मुख्य सर्किट बोर्ड.',
+        description: 'संगणकाचा पाया. हे सीपीयू, जीपीयू, रॅम, स्टोरेज आ��ि परिधीय साधनांमध्ये विद्युत कनेक्शन आणि संप्रेषण मार्ग (बस) प्रदान करते.',
+        details: {
+            function: 'PSU पासून घटकांना वीज वितरित करते. चिपसेटद्वारे संवाद सुलभ करते. BIOS/UEFI फर्मवेअर ठेवते.',
+            internals: 'कॉपर ट्रेससह बहु-स्तरीय PCB (प्रिंटेड सर्किट बोर्ड). सीपीयू सॉकेट, रॅम स्लॉट्स, PCIe स्लॉट्स, VRMs (व्होल्टेज रेग्युलेटर मॉड्यूल्स) आणि मागील I/O पोर्ट्स असतात.',
+            manufacturing: 'फायबरग्लास आणि कॉपरचे स्तर एकत्र लॅमिनेट केले जातात. ट्रेसेस कोरले जातात. कॅपेसिटर, स्लॉट्स आणि पोर्ट्स सारखे घटक सोल्डर केले जातात (बहुतेक रोबोट्सद्वारे).',
+            interaction: 'सर्व काही त्यात प्लग केले जाते. PCIe लेन आणि अंतर्गत बसद्वारे सीपीयू आणि इतर भागांमध्ये डेटा रूट करते.',
+        },
+        specs: {
+            formFactor: 'ATX, Micro-ATX, Mini-ITX',
+            socket: 'सीपीयूशी जुळते',
+            chipset: 'Z790, X670, B650',
+        },
+        visuals: {
+            color: '#ff0055'
+        }
+    },
+    {
+        id: 'storage',
+        name: 'स्टोरेज (SSD/HDD)',
+        shortName: 'स्टोरेज',
+        category: 'स्टोरेज',
+        icon: 'Database',
+        summary: 'दीर्घकालीन मेमरी. तुमचे OS, फाइल्स आणि गेम्स कायमस्वरूपी संग्रहित करते.',
+        description: 'रॅमच्या विपरीत, स्टोरेज अ-अस्थिर आहे. आधुनिक संगणक उच्च गतीसाठी NVMe SSD वापरतात, तर HDD मोठ्या प्रमाणात स्टोरेजसाठी वापरले जातात.',
+        details: {
+            function: 'वीज बंद असतानाही डेटा टिकवून ठेवते. आवश्यकतेनुसार OS आणि प्रोग्राम रॅममध्ये लोड करते.',
+            internals: 'SSD: NAND फ्लॅश मेमरी सेल आणि कंट्रोलर. HDD: फिरणाऱ्या चुंबकीय प्लॅटर्स आणि एक्च्युएटर आर्मवर रीड/राइट हेड.',
+            manufacturing: 'SSD: रॅम/सीपीयू निर्मितीसारखेच. HDD: स्वच्छ कक्षात अचूक यांत्रिक असेंबली.',
+            interaction: 'M.2 (PCIe) किंवा SATA द्वारे मदरबोर्डशी जोडलेले. सीपीयू डेटाची विनंती करते, जो नंतर रॅममध्ये कॉपी केला जातो.',
+        },
+        specs: {
+            type: 'NVMe SSD, SATA SSD, HDD',
+            capacity: '५००GB - २०TB',
+            speed: '५०० MB/s - १२,००० MB/s',
+        },
+        visuals: {
+            color: '#ffaa00'
+        }
+    },
+    {
+        id: 'psu',
+        name: 'पॉवर सप्लाय युनिट (PSU)',
+        shortName: 'पीएसयू',
+        category: 'वीज',
+        icon: 'Zap',
+        summary: 'भिंतीच्या विजेला (AC) संगणक विजेत (DC) रूपांतरित करते.',
+        description: 'सिस्टमच्या विजेचे हृदय. हे तुमच्या भिंतीवरील उच्च व्होल्टेज AC घेते आणि घटकांसाठी स्थिर १२V, ५V आणि ३.३V DC रेलमध्ये रूपांतरित करते.',
+        details: {
+            function: 'स्वच्छ, स्थिर वीज प्रदान करते. सर्ज आणि स्पाइक्सपासून घटकांचे संरक्षण करते.',
+            internals: 'ट्रान्सफॉर्मर, कॅपेसिटर, रेक्टिफायर आणि स्विचिंग ट्रान्झिस्टर. थंड करण्यासाठी मोठे हीटसिंक आणि पंखा.',
+            manufacturing: 'PCB वर इलेक्ट्रॉनिक घटकांची असेंबली, मॉड्यूलर किंवा स्थिर केबल्ससह धातूच्या बॉक्समध्ये बंद.',
+            interaction: 'मदरबोर्डशी जोडते (२४-पिन, सीपीयू ८-पिन), GPU (PCIe केबल्स) आणि SATA उपकरणे.',
+        },
+        specs: {
+            wattage: '५००W - १६००W',
+            efficiency: '८०+ ब्रॉन्झ, गोल्ड, प्लॅटिनम, टायटॅनियम',
+            modularity: 'पूर्ण, अर्ध, नाही',
+        },
+        visuals: {
+            color: '#ffff00'
+        }
+    },
+    {
+        id: 'cooler',
+        name: 'सीपीयू कूलर',
+        shortName: 'कूलर',
+        category: 'कूलिंग',
+        icon: 'Wind',
+        summary: 'जास्त गरम होण्यापासून रोखण्यासाठी सीपीयू थंड ठेवते.',
+        description: 'सीपीयू काम करत असताना भरपूर उष्णता निर्माण करते. कूलर ही उष्णता नष्ट करते जेणेकरून प्रोसेसर सुरक्षित तापमान मर्यादेत कार्य करेल.',
+        details: {
+            function: 'सीपीयू IHS (इंटिग्रेटेड हीट स्प्रेडर) पासून फिन्सपर्यंत उष्णता हस्तांतरित करते, जेथे पंखे ते उडवतात.',
+            internals: 'एअर कूलर: मेटल हीटसिंक (अॅल्युमिनियम/कॉपर) + पंखा. AIO (लिक्विड): पंप, रेडिएटर, ट्यूबिंग, द्रव शीतलक.',
+            manufacturing: 'हीटसिंक धातूपासून मशीन केलेले किंवा एक्सट्रूड केलेले आहेत. हीट पाईप्स थोड्या प्रमाणात द्रवाने भरलेले असतात.',
+            interaction: 'सीपीयूच्या वर (थर्मल पेस्टसह) थेट बसते. मदरबोर्ड CPU_FAN हेडरशी जोडते.',
+        },
+        specs: {
+            type: 'एअर, AIO लिक्विड',
+            tdp: '१५०W - ३००W',
+            fanSize: '१२०mm, १४०mm',
+        },
+        visuals: {
+            color: '#00ffff'
+        }
+    },
+    {
+        id: 'case',
+        name: 'पीसी केस (चेसिस)',
+        shortName: 'केस',
+        category: 'चेसिस',
+        icon: 'Box',
+        summary: 'सर्व घटक एकत्र ठेवणारे आवरण.',
+        description: 'अंतर्गत घटकांचे संरक्षण करते आणि हवा प्रवाह व्यवस्थापन प्रदान करते. हे बिल्डचे आकार आणि सौंदर्य परिभाषित करते.',
+        details: {
+            function: 'घटकांना ठेवते, धूळ/नुकसानीपासून संरक्षण करते आणि हवा प्रवाह निर्देशित करते.',
+            internals: 'मेटल फ्रेम (स्टील/अॅल्युमिनियम), टेम्पर्ड ग्लास पॅनेल, ड्राइव्ह बे, केबल मॅनेजमेंट चॅनेल.',
+            manufacturing: 'धातूच्या पत्र्या स्टॅम्प आणि दुमडल्या जातात, पेंट किंवा पावडर-कोटेड.',
+            interaction: 'सर्व काही त्याच्या आत माउंट केले आहे. फ्रंट पॅनेल बटणे मदरबोर्डशी जोडतात.',
+        },
+        specs: {
+            formFactor: 'ATX, mATX, ITX',
+            material: 'स्टील, अॅल्युमिनियम, काच',
+            airflow: 'उच्च एअरफ्लो, शांत',
+        },
+        visuals: {
+            color: '#888888'
+        }
+    },
+    {
+        id: 'fan',
+        name: 'केस फॅन',
+        shortName: 'फॅन',
+        category: 'कूलिंग',
+        icon: 'Fan',
+        summary: 'केसमध्ये आणि बाहेर हवा हलवते.',
+        description: 'हवा प्रवाहासाठी आवश्यक. इनटेक फॅन थंड हवा आत आणतात आणि एक्झॉस्ट फॅन गरम हवा बाहेर ढकलतात.',
+        details: {
+            function: 'केसमधून हवा फिरवण्यासाठी सकारात्मक किंवा नकारात्मक हवा दाब तयार करते.',
+            internals: 'मोटर, हब, ब्लेड, फ्रेम. बहुतेकदा RGB LED समाविष्ट असतात.',
+            manufacturing: 'इंजेक्शन मोल्डेड प्लास्टिक ब्लेड आणि फ्रेम. ब्रशलेस DC मोटर.',
+            interaction: 'केसमध्ये माउंट केलेले. मदरबोर्ड SYS_FAN हेडरशी जोडलेले.',
+        },
+        specs: {
+            size: '१२०mm, १४०mm',
+            speed: '६०० - २००० RPM',
+            airflow: 'CFM',
+        },
+        visuals: {
+            color: '#ffffff'
+        }
+    }
+]
+};
+
+export const getComponents = (lang = 'en') => {
+    return componentsData[lang] || componentsData.en;
+};
+
+// For backward compatibility
+export const components = componentsData.en;
